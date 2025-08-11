@@ -264,4 +264,5 @@ For support, issues, or feature requests:
 
 **Created by Homnaadda** - Professional Music Management Platform
 
-*MusicFlow combines the power of modern web technologies with professional-grade music processing to deliver an exceptional user experience for music enthusiasts and professionals alike.*
+*MusicFlow combines the power of modern web technologies with professional-grade music processing to deliver an exceptional user experience for music enthusiasts and professionals alike.*#   M u s i c F l o w  
+ 
